@@ -1,0 +1,110 @@
+{
+  "anime_list": [
+    {
+      "id": "86-eighty-six",
+      "title": "86: Eighty Six",
+      "poster": "https://example.com/posters/86.jpg",
+      "description": "Война между Республикой Сан-Магнория и Империей Джиад шла уже девять лет. Хотя республика утверждала, что не понесла ни единой потери, на самом деле это было не так. За пределами 85-ти районов, в котором жили «граждане», существовал «незачищенный» 86-й сектор, где мужчины и женщины, лишенные даже права считаться людьми, сражались в беспилотных дронах...",
+      "rating": 8.7,
+      "status": "Завершено",
+      "genres": ["Драма", "Мекка", "Военный", "Научная фантастика"],
+      "year": 2021,
+      "total_episodes": 23,
+      "seasons": [
+        {
+          "id": "season1",
+          "number": 1,
+          "title": "Первый сезон",
+          "episodes_count": 11,
+          "episodes": [
+            {
+              "number": 1,
+              "title": "Ундертэйкер",
+              "video_url": "https://example.com/videos/86/s1e1.mp4",
+              "duration": 1440,
+              "description": "Первая встреча с Отрядом Спидофэг"
+            },
+            {
+              "number": 2,
+              "title": "Спидофэг",
+              "video_url": "https://example.com/videos/86/s1e2.mp4",
+              "duration": 1440,
+              "description": "Знакомство с членами отряда"
+            }
+          ]
+        },
+        {
+          "id": "season2",
+          "number": 2,
+          "title": "Второй сезон",
+          "episodes_count": 12,
+          "episodes": [
+            {
+              "number": 1,
+              "title": "Взгляд вперед",
+              "video_url": "https://example.com/videos/86/s2e1.mp4",
+              "duration": 1440,
+              "description": "Начало нового сезона"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "attack-on-titan",
+      "title": "Attack on Titan",
+      "poster": "https://example.com/posters/aot.jpg",
+      "description": "Человечество живет в городах, окруженных тремя огромными стенами, защищающими людей от гигантских человекоподобных существ — титанов.",
+      "rating": 9.0,
+      "status": "Завершено",
+      "genres": ["Экшен", "Драма", "Фэнтези"],
+      "year": 2013,
+      "total_episodes": 75,
+      "seasons": [
+        {
+          "id": "season1",
+          "number": 1,
+          "title": "Первый сезон",
+          "episodes_count": 25,
+          "episodes": [
+            {
+              "number": 1,
+              "title": "Тому, перед кем вы падаете ниц",
+              "video_url": "https://example.com/videos/aot/s1e1.mp4",
+              "duration": 1440,
+              "description": "Первое появление титанов"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "demon-slayer",
+      "title": "Demon Slayer: Kimetsu no Yaiba",
+      "poster": "https://example.com/posters/demon-slayer.jpg",
+      "description": "Тандзиро Камадо — старший сын в семье, потерявший своего отца. Однажды он уходит в другой город, чтобы продать древесный уголь...",
+      "rating": 8.7,
+      "status": "Онгоинг",
+      "genres": ["Экшен", "Сверхъестественное", "Сёнэн"],
+      "year": 2019,
+      "total_episodes": 55,
+      "seasons": [
+        {
+          "id": "season1",
+          "number": 1,
+          "title": "Первый сезон",
+          "episodes_count": 26,
+          "episodes": [
+            {
+              "number": 1,
+              "title": "Жестокость",
+              "video_url": "https://example.com/videos/demon-slayer/s1e1.mp4",
+              "duration": 1440,
+              "description": "Начало путешествия Тандзиро"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
